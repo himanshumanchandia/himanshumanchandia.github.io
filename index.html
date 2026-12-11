@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Himanshu Manchandia</title>
+<meta name="description" content="Himanshu Manchandia, Data Science and Statistics at UC Berkeley. Data science, analytics and from-scratch ML projects.">
+<style>
+  :root {
+    --bg: #fbfaf7;
+    --text: #1d1d1b;
+    --muted: #6b6a66;
+    --line: #e6e3dc;
+    --accent: #1f5f8b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141413;
+      --text: #ecebe6;
+      --muted: #9b9a94;
+      --line: #2c2b28;
+      --accent: #7fb6e0;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.65 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 72px 24px 96px; }
+  h1 { font-size: 34px; line-height: 1.2; margin: 0 0 4px; font-weight: 600; letter-spacing: -0.01em; }
+  .role { color: var(--muted); margin: 0 0 32px; font-size: 16px; }
+  p { margin: 0 0 16px; }
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid transparent; }
+  a:hover { border-bottom-color: var(--accent); }
+  h2 {
+    font: 600 13px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    text-transform: uppercase; letter-spacing: 0.12em;
+    color: var(--muted);
+    margin: 56px 0 20px; padding-bottom: 10px;
+    border-bottom: 1px solid var(--line);
+  }
+  ol { list-style: none; margin: 0; padding: 0; }
+  li { margin: 0 0 28px; }
+  .head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+  .title { font-weight: 600; }
+  .title .sep { color: var(--muted); font-weight: 400; }
+  .meta {
+    font: 13px/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    color: var(--muted); white-space: nowrap;
+  }
+  li p { margin: 6px 0 0; }
+  .contact { display: grid; grid-template-columns: 110px 1fr; row-gap: 8px; }
+  .contact dt { color: var(--muted); }
+  .contact dd { margin: 0; }
+  footer { margin-top: 64px; color: var(--muted); font-size: 14px; }
+  @media (max-width: 520px) {
+    main { padding-top: 48px; }
+    h1 { font-size: 28px; }
+    .meta { white-space: normal; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <h1>Himanshu Manchandia</h1>
+  <p class="role">Data Science &amp; Statistics, Bay Area</p>
+
+  <p>I like rebuilding things from scratch to understand how they really work, and turning messy data into answers people can use. Right now I'm a data scientist on a consulting project for <a href="https://www.gene.com/">Genentech</a>, building dashboards for their clinical lifecycle management data. On the side I run Soleil Supplies, a one-person e-commerce brand that has shipped 40,000+ orders.</p>
+  <p>I study Data Science and Statistics at UC Berkeley, graduating in 2028. I'm looking for Summer 2027 internships in data science, analytics or applied ML.</p>
+  <p>Away from a keyboard I'm usually at the gym or gaming.</p>
+
+  <h2>Work</h2>
+  <ol>
+    <li>
+      <div class="head">
+        <span class="title">Genentech <span class="sep">·</span> Data Scientist (Contract)</span>
+        <span class="meta">2026 – now</span>
+      </div>
+      <p>Through a UC Berkeley consulting club, I build Plotly and Streamlit dashboards in Python that track Genentech's clinical lifecycle management data, and write the SQL that queries, cleans and validates the data behind them.</p>
+    </li>
+    <li>
+      <div class="head">
+        <span class="title">Soleil Supplies <span class="sep">·</span> Founder &amp; Product Designer</span>
+        <span class="meta">2025 – now</span>
+      </div>
+      <p>An e-commerce brand for electric dirt bike accessories that I run solo. I took 20+ products from 3D-printed prototypes at home to factory production, reached 40,000+ orders on Shopify, and grew a 14,000-follower TikTok with zero ad spend.</p>
+    </li>
+    <li>
+      <div class="head">
+        <span class="title">Schreiber Foods <span class="sep">·</span> Sustainability Consulting Extern</span>
+        <span class="meta">2025</span>
+      </div>
+      <p>Audited waste and recycling data across 16 facilities and found one site at a 61.2% recycling rate against a 100% goal. Proposed farm partnerships to divert 116,210 lbs of food waste a year into animal feed, with a cost model projecting $3K–5K in annual savings.</p>
+    </li>
+  </ol>
+
+  <h2>Projects</h2>
+  <ol>
+    <li>
+      <div class="head">
+        <a class="title" href="https://github.com/YOUR-USERNAME/tinyshazam">tinyshazam</a>
+        <span class="meta">Python · NumPy · SQLite</span>
+      </div>
+      <p>How Shazam recognizes a song, rebuilt from scratch: spectrogram peaks are paired into hashes, stored in SQLite, and matched by voting on time offsets. Across 1,000 synthetic tracks it identifies 5-second clips with 100% top-1 accuracy, even at -5 dB noise, in about 40 ms per query.</p>
+    </li>
+    <li>
+      <div class="head">
+        <a class="title" href="https://github.com/YOUR-USERNAME/hnswlite">hnswlite</a>
+        <span class="meta">Python · NumPy</span>
+      </div>
+      <p>The HNSW graph behind modern vector databases, in about 320 lines of NumPy: layered graphs, diverse neighbor pruning and save/load. Reaches 0.984 recall@10 at 0.7 ms per query, with a sweep that maps the recall and latency tradeoff, all checked against exact search in CI.</p>
+    </li>
+    <li>
+      <div class="head">
+        <a class="title" href="https://github.com/YOUR-USERNAME/cfrpoker">cfrpoker</a>
+        <span class="meta">Python · NumPy</span>
+      </div>
+      <p>CFR and CFR+ solvers for Kuhn and Leduc poker that learn through self-play and measure their distance from Nash equilibrium with exact best responses. CFR+ drops below 0.001 exploitability in 500 iterations, a mark vanilla CFR still misses after 5,000.</p>
+    </li>
+  </ol>
+
+  <h2>Contact</h2>
+  <dl class="contact">
+    <dt>Email</dt>
+    <dd><a href="mailto:himanshumanchandia@berkeley.edu">himanshumanchandia@berkeley.edu</a></dd>
+    <dt>GitHub</dt>
+    <dd><a href="https://github.com/YOUR-USERNAME">YOUR-USERNAME</a></dd>
+    <dt>LinkedIn</dt>
+    <dd><a href="https://www.linkedin.com/in/himanshu-manchandia-17a572290/">himanshu-manchandia</a></dd>
+    <dt>Based in</dt>
+    <dd>Berkeley and the Bay Area</dd>
+  </dl>
+
+  <footer>© 2026 Himanshu Manchandia</footer>
+
+</main>
+</body>
+</html>
